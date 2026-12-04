@@ -2,13 +2,12 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>MêÂ³dulo 3.8: Movimento 7 ê¢â¬â Empilhe passadas ê¢â¬â e guarde os comprovantes | Sites 3D e CARCKHÉtogrêÂ¡ficos</title>
+<title>Módulo 3.8: Movimento 7 — Empilhe passadas — e guarde os comprovantes | Sites 3D e Cinematográficos</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -27,50 +26,21 @@
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
     html:not(.dark) .text-white { color: #111827; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-sites-3d/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-sites-3d/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-sites-3d/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../en/trilha3-guia-prompting/modulo-3-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../es/trilha3-guia-prompting/modulo-3-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+  </style>
+<link href="https://inematds.github.io/curso-sites-3d/trilha3-guia-prompting/modulo-3-8.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-sites-3d/en/trilha3-guia-prompting/modulo-3-8.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-sites-3d/es/trilha3-guia-prompting/modulo-3-8.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-8.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../en/trilha3-guia-prompting/modulo-3-8.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../es/trilha3-guia-prompting/modulo-3-8.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../index.html">
-<span class="text-2xl">ê°Å¸Å½Â¬</span>
+<span class="text-2xl">🎬</span>
 <span class="font-bold text-lg hidden sm:inline">Sites 3D</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-neutral-400 hover:text-yellow-300 text-sm font-medium hidden md:inline" href="../index.html">ê¢â Â Times de IA</a>
+<a class="text-neutral-400 hover:text-yellow-300 text-sm font-medium hidden md:inline" href="../index.html">← Times de IA</a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-curso-sites-3d" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1-skill-scroll/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Skill</span></a>
@@ -88,22 +58,22 @@
 </nav>
 <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-purple-400" href="../index.html">InêÂ­cio</a>
+<a class="hover:text-purple-400" href="../index.html">Início</a>
 <span>/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a>
 <span>/</span>
-<span class="text-purple-400">MêÂ³dulo 3.8</span>
+<span class="text-purple-400">Módulo 3.8</span>
 </div>
 </nav>
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.8 êÂ· TRILHA 3</span>
-<h1 class="text-2xl sm:text-4xl font-bold mb-4 leading-tight">ê°Å¸Â§Â­ Movimento 7 ê¢â¬â Empilhe passadas ê¢â¬â e guarde os comprovantes</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Um prompt te dêÂ¡ o esqueleto. As passadas te dêÂ£o o que as pessoas tiram print.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.8 · TRILHA 3</span>
+<h1 class="text-2xl sm:text-4xl font-bold mb-4 leading-tight">🧭 Movimento 7 — Empilhe passadas — e guarde os comprovantes</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Um prompt te dá o esqueleto. As passadas te dão o que as pessoas tiram print.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">0</div>
-<div class="text-xs text-neutral-400">TêÂ³picos</div>
+<div class="text-xs text-neutral-400">Tópicos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">2 min</div>
@@ -122,16 +92,16 @@
 </header>
 <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <article class="leading-relaxed">
-<p class="text-neutral-300 mb-4 leading-relaxed">Um prompt te dêÂ¡ o esqueleto. As passadas te dêÂ£o o que as pessoas tiram print.</p><p class="text-neutral-300 mb-4 leading-relaxed">Passada 1 êÂ© a construêÂ§êÂ£o. Passada 2: "Add the project gallery, the 3-step process section, and a FAQ that answers the top 5 objections roofing customers actually have." Passada 3: o que a inspeêÂ§êÂ£o com olhos novos apontou. A demo viral da nave espacial que todo mundo amou? Na terceira passada, ela tinha armêÂ¡rios que abriam com itens dentro. As passadas se acumulam.</p><p class="text-neutral-300 mb-4 leading-relaxed">E quando um prompt produz algo êÂ³timo ê¢â¬â salve-o. Seus prompts vencedores sêÂ£o modelos: troque o nome do negêÂ³cio e o nicho e vocêÂª transformou uma construêÂ§êÂ£o de site de US$ 2.000 em um serviêÂ§o repetêÂ­vel. Essa êÂ© a parte que todos pulam, e êÂ© a parte que paga. A demo êÂ© o comprovante; o prompt salvo êÂ© o negêÂ³cio.</p><p class="text-neutral-300 mb-4 leading-relaxed">A ANATOMIA ê¢â¬â COPIE ISSO</p><p class="text-neutral-300 mb-4 leading-relaxed">A TAREFA Construa ___ para ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">A SENSAêâ¡êÆO Deve parecer ___ / fazer o usuêÂ¡rio ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">IMPEDITIVOS NêÂ£o negociêÂ¡veis: ___, ___, ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">CONCLUêÂDO QUANDO VocêÂª terminou quando: ___ , ___ , ___ (todos verificêÂ¡veis).</p><p class="text-neutral-300 mb-4 leading-relaxed">A GELADEIRA Aqui estêÂ¡ tudo o que vocêÂª precisa: nomes, textos, cores, caminhos, links.</p><p class="text-neutral-300 mb-4 leading-relaxed">Cinco linhas. Esse êÂ© o mêÂ©todo inteiro em forma de modelo. Tarefa, sensaêÂ§êÂ£o, limites, linha de chegada, materiais ê¢â¬â depois saia do caminho.</p><p class="text-neutral-300 mb-4 leading-relaxed">Um aviso antes de vocêÂª ir construir O assistente avanêÂ§ado estêÂ¡ incluêÂ­do apenas nos planos pagos por um perêÂ­odo limitado ê¢â¬â depois disso, passa para crêÂ©ditos por uso. Tudo neste guia funciona em outros modelos tambêÂ©m, mas se vocêÂª quer sentir o teto, execute seu primeiro prompt do MêÂ©todo do Contratador no assistente avanêÂ§ado esta semana.</p><p class="text-neutral-300 mb-4 leading-relaxed">Agora ê¢â¬â a muniêÂ§êÂ£o</p>
+<p class="text-neutral-300 mb-4 leading-relaxed">Um prompt te dá o esqueleto. As passadas te dão o que as pessoas tiram print.</p><p class="text-neutral-300 mb-4 leading-relaxed">Passada 1 é a construção. Passada 2: "Add the project gallery, the 3-step process section, and a FAQ that answers the top 5 objections roofing customers actually have." Passada 3: o que a inspeção com olhos novos apontou. A demo viral da nave espacial que todo mundo amou? Na terceira passada, ela tinha armários que abriam com itens dentro. As passadas se acumulam.</p><p class="text-neutral-300 mb-4 leading-relaxed">E quando um prompt produz algo ótimo — salve-o. Seus prompts vencedores são modelos: troque o nome do negócio e o nicho e você transformou uma construção de site de US$ 2.000 em um serviço repetível. Essa é a parte que todos pulam, e é a parte que paga. A demo é o comprovante; o prompt salvo é o negócio.</p><p class="text-neutral-300 mb-4 leading-relaxed">A ANATOMIA — COPIE ISSO</p><p class="text-neutral-300 mb-4 leading-relaxed">A TAREFA Construa ___ para ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">A SENSAÇÃO Deve parecer ___ / fazer o usuário ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">IMPEDITIVOS Não negociáveis: ___, ___, ___.</p><p class="text-neutral-300 mb-4 leading-relaxed">CONCLUÍDO QUANDO Você terminou quando: ___ , ___ , ___ (todos verificáveis).</p><p class="text-neutral-300 mb-4 leading-relaxed">A GELADEIRA Aqui está tudo o que você precisa: nomes, textos, cores, caminhos, links.</p><p class="text-neutral-300 mb-4 leading-relaxed">Cinco linhas. Esse é o método inteiro em forma de modelo. Tarefa, sensação, limites, linha de chegada, materiais — depois saia do caminho.</p><p class="text-neutral-300 mb-4 leading-relaxed">Um aviso antes de você ir construir O assistente avançado está incluído apenas nos planos pagos por um período limitado — depois disso, passa para créditos por uso. Tudo neste guia funciona em outros modelos também, mas se você quer sentir o teto, execute seu primeiro prompt do Método do Contratador no assistente avançado esta semana.</p><p class="text-neutral-300 mb-4 leading-relaxed">Agora — a munição</p>
 </article>
 <div class="mt-12 pt-8 border-t border-dark-600 flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-3-7.html">ê¢â Â MêÂ³dulo 3.7</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-9.html">MêÂ³dulo 3.9 ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-3-7.html">← Módulo 3.7</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-9.html">Módulo 3.9 →</a>
 </div>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Sites 3D e CARCKHÉtogrêÂ¡ficos êÂ· Material educacional | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
+<p>Sites 3D e Cinematográficos · Material educacional | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-sites-3d" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
