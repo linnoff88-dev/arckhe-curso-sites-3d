@@ -1,29 +1,29 @@
-[![arckhe-curso-sites-3d — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-sites-3d/)
-
 # arckhe-curso-sites-3d — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-curso-sites-3d](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-sites-3d/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-sites-3d/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-curso-sites-3d/](https://linnoff88-dev.github.io/arckhe-curso-sites-3d/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `trilha1-skill-scroll/` | Conteúdo publicado |
-| `trilha2-prompts-sites/` | Conteúdo publicado |
-| `trilha3-guia-prompting/` | Conteúdo publicado |
-| `trilha4-prompts-espetaculos/` | Conteúdo publicado |
-| `trilha5-seedance/` | Conteúdo publicado |
+- `en`
+- `es`
+- `i18n`
+- `index.html`
+- `trilha1-skill-scroll`
+- `trilha2-prompts-sites`
+- `trilha3-guia-prompting`
+- `trilha4-prompts-espetaculos`
+- `trilha5-seedance`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-sites-3d/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-sites-3d)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-sites-3d](https://github.com/linnoff88-dev/arckhe-curso-sites-3d)
+ARCKHÉ AI · [arckhe-curso-sites-3d](https://github.com/linnoff88-dev/arckhe-curso-sites-3d)
